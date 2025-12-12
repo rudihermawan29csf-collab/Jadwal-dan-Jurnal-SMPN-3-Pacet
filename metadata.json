@@ -1,0 +1,7 @@
+{
+  "name": "Jadwal dan Jurnal Online FIx",
+  "description": "A comprehensive dashboard for managing and visualizing teacher task distributions, schedules, and workload analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
